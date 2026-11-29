@@ -1,123 +1,139 @@
-/* CSS by Christina Carrasquilla, updated by Ali Boutte */
-
-/* ===== Color Palette ===== 
-
-    background: #0f172a;
-    nav-footer: #020617;
-    card: #1e293b;
-    text-main: #e2e8f0;
-    text-muted: #94a3b8;
-    accent: #38bdf8;
-}
+/* Color Palette:
+   background: #0f172a
+   nav/footer: #020617
+   card:       #1e293b
+   text main:  #e2e8f0
+   text muted: #94a3b8
+   accent:     #38bdf8
 */
 
-/* ===== GLOBAL (Base) Styles ===== */
-body {
-    font-family: Helvetica, Arial, sans-serif;
-    margin: 0rem;
-    background-color: #0f172a;
-    color: #e2e8f0;
-    display:grid;
-    grid-template-columns:1fr 300px;
+/* GLOBAL / Base Styles */
+* {
+  box-sizing: border-box;
 }
 
+body {
+  font-family: Helvetica, Arial, sans-serif;
+  margin: 0;
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+/* Header */
 header {
-    background-color: #1e293b;
-    text-align: center;
-    padding: 1.5rem;
+  background-color: #1e293b;
+  text-align: center;
+  padding: 1.5rem;
 }
 
 header h1 {
-    margin: 0;
+  margin: 0;
 }
 
 header p {
-    margin-top: 0.5rem;
-    color: #94a3b8;
+  margin-top: 0.5rem;
+  color: #94a3b8;
 }
 
+/* Navigation */
 nav {
-    background-color: #020617;
+  background-color: #020617;
 }
 
 nav ul {
-    list-style: none;
-    margin: 0;
-    padding: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
 nav a {
-    color: #e2e8f0;
-    text-decoration: none;
-    padding: 0.5rem;
-    display: block;
-    border-left: 4px solid #38bdf8;
-    margin: 0.25rem;
+  color: #e2e8f0;
+  text-decoration: none;
+  padding: 0.5rem;
+  display: block;
+  border-left: 4px solid #38bdf8;
+  margin: 0.25rem;
 }
 
 nav a:hover {
-    background-color: #334155;
+  background-color: #334155;
 }
 
+/* Main Content & Cards */
 main {
-    padding: 1rem;
+  padding: 1rem;
 }
 
 img {
-    width:100%;
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
-#screenings, #workshops, #collaborations {
-    background-color: #1e293b;
-    padding: 1rem;
-    border-left: 4px solid #38bdf8;
+.screenings,
+.workshops,
+.collaborations {
+  background-color: #1e293b;
+  padding: 1rem;
+  border-left: 4px solid #38bdf8;
+  margin-bottom: 1rem;
 }
 
+/* Sidebar / Aside */
 aside {
-    background-color: #38bdf8;
-    color: #1e293b;
-    padding: 1rem;
+  background-color: #38bdf8;
+  color: #1e293b;
+  padding: 1rem;
 }
 
-aside {
-    display:block;
-    background-color:#020617;
-    color:#e2e8f0;
-    padding:1rem 2rem;
-    text-decoration:none;
-    text-align:center;
-}
-aside:hover {
-    color:#020617;
-    background-color:#e2e8f0;
+aside a {
+  display: block;
+  background-color: #020617;
+  color: #e2e8f0;
+  padding: 1rem 2rem;
+  text-decoration: none;
+  text-align: center;
 }
 
+aside a:hover {
+  color: #020617;
+  background-color: #e2e8f0;
+}
+
+/* Footer */
 footer {
-    background-color: #020617;
-    text-align: center;
-    padding: 1rem;
-    margin-top: 1rem;
+  background-color: #020617;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 1rem;
 }
-@media screen and (min-width:800px){
-   nav ul {
-    display: flex;
-    justify-content: center;
-    gap: 1rem; 
-    display:grid;
-    grid-template-columns:1fr 300px;
-   }
-header,nav,footer {
+
+/* Desktop Layout (800px and up) */
+@media screen and (min-width: 800px) {
+  body {
     display: grid;
+    grid-template-columns: 1fr 300px;
+  }
+
+  header,
+  nav,
+  footer {
     grid-column: 1 / -1;
-}
-nav {
-display: flex;
-justify-content: space-around;
-}
-.card-row {
+  }
+
+  nav ul {
     display: flex;
-    }
-.card-row section {
+    justify-content: space-around;
+    gap: 1rem;
+  }
+
+  .card-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .card-row section {
     width: 30%;
-}
+  }
 }
