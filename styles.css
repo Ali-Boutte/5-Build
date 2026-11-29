@@ -2,7 +2,7 @@
 
 /* ===== Color Palette ===== 
 
-    backgound: #0f172a;
+    background: #0f172a;
     nav-footer: #020617;
     card: #1e293b;
     text-main: #e2e8f0;
@@ -14,10 +14,9 @@
 /* ===== GLOBAL (Base) Styles ===== */
 body {
     font-family: Helvetica, Arial, sans-serif;
-    margin: 0;
+    margin: 0rem;
     background-color: #0f172a;
     color: #e2e8f0;
-    min-width:500px;
     display:grid;
     grid-template-columns:1fr 300px;
 }
@@ -53,7 +52,7 @@ nav a {
     padding: 0.5rem;
     display: block;
     border-left: 4px solid #38bdf8;
-    margin: .25rem;
+    margin: 0.25rem;
 }
 
 nav a:hover {
@@ -71,7 +70,6 @@ img {
 #screenings, #workshops, #collaborations {
     background-color: #1e293b;
     padding: 1rem;
-    padding: 1rem;
     border-left: 4px solid #38bdf8;
 }
 
@@ -79,10 +77,9 @@ aside {
     background-color: #38bdf8;
     color: #1e293b;
     padding: 1rem;
-    padding: 1rem;
 }
 
-a {
+aside {
     display:block;
     background-color:#020617;
     color:#e2e8f0;
@@ -90,7 +87,7 @@ a {
     text-decoration:none;
     text-align:center;
 }
-a:hover {
+aside:hover {
     color:#020617;
     background-color:#e2e8f0;
 }
@@ -106,10 +103,12 @@ footer {
     display: flex;
     justify-content: center;
     gap: 1rem; 
+    display:grid;
+    grid-template-columns:1fr 300px;
    }
 header,nav,footer {
     display: grid;
-    grid-column: 1 /-1;
+    grid-column: 1 / -1;
 }
 nav {
 display: flex;
@@ -122,11 +121,3 @@ justify-content: space-around;
     width: 30%;
 }
 }
-
-/* ===== Media Query (Medium) ===== */
-/* write a media query for a screen with at least 800px */
-/* change the body's grid template to 1fr 300px */
-/* target the header, nav, and footer and style their grid-column to 1/-1 */
-/* target the nav and display it flex, spaceed around */
-/* target the .card-row to display flex */
-/* target the sections in .card-row witha width for 30% */
